@@ -1,0 +1,10 @@
+El día 06/09/2023 tratamos de dar nuestro primer gran paso en la automatización de nuestros duckiebots, la capacitación de ese día trató de que a través de la cámara de nuestro vehículo, detecte a un ciudadano de duckietown, aunque siendo más específicos, que detecte las cosas del color amarillo de los patitos y lo encierre en un rectángulo.
+
+El desafío se enfocó en detectar en escoger un rango óptimo de colores de HSV para que la cámara detecte el amarillo de estos ciudadanos de duckietown que considerando que en estas fechas patriotas, los accidentes automovilísticos son muy comunes, el lograr esta detección correctamente significaría un gran avance con nuestro principal objetivo que es la automatización de los duckiebots y la seguridad de duckietown.
+
+Lamentablemente, no fuimos capaces de cumplir con este desafío durante la hora de trabajo, tuvimos muchas dificultades a la hora de escoger el rango óptimo de colores de tal forma que el amarillo del pato sea detectado, esto sumado a que no entendimos tan rápido el código para que publicáramos la imagen de la máscara, que se trata en dejar todo negro excepto el color que queremos detectar.
+De haber publicado esa imagen desde el principio hubiera sido de mucha más ayuda a la hora de escoger nuestro rango de colores por lo que yo seleccionaría esta como nuestra gran dificultad.
+
+Para mejorar esto, podemos seguir de manera inmediata las instrucciones que se nos da durante la capacitación para así no olvidar ni tampoco ignorar detalles importantes.
+
+Para finalizar me gustaría hacer la reflexión de ¿cómo podemos detectar un pato de una forma que no sea el color?, ¿qué pasará cuando un ciudadano de duckietown vaya a la playa y llegue más bronceado de lo normal y la cámara de nuestro duckiebot no lo detecte ?, supongo que la respuesta de esto se esconde en lo que es una máscara, espero que podamos seguir aprendiendo acerca de esto.  
